@@ -1,0 +1,9 @@
+## Interface: 30300
+## Title: Zone Quest Tracker
+## Notes: Asynchronously tracks completed quests against the Ascension DB.
+## Author: Bogdan Pavlyuchenkov - Arq
+## Version: 1.2
+## SavedVariables: ZQT_IgnoreList
+
+AscensionQuestDB.lua
+core.lua
